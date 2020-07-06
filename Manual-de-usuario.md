@@ -54,51 +54,26 @@ Una vez descargado el proyecto en su computador debe realizar una serie de pasos
 
 5.El campo **user **corresponde al nombre con el que creo previamente en el ServerFTP, en este caso seria test o el que usted ingreso cuando lo creo y en el campo **pass**  la contraseña que le asigno al usuario cuando lo creo anteriormente y luego presione el botón Log in, con esto hemos logrado conectarnos a nuestro ServerFTP 
 
-![alt text](https://i.ibb.co/MsX32k8/12.png)
+![alt text](https://i.ibb.co/pyL4bVh/9.png)
 
 
 6. Si al presionar Log In el mensaje que muestra es el siguiente:
 
-![alt text](https://i.ibb.co/J3dKRwq/13.png)
+![alt text](https://i.ibb.co/HYFyttC/10.png)
 
-**Asegúrese de que ingreso los mismos datos  de username y password que uso a la hora crear el usuario en el FTPServer ** ya que uno de los dos campos no coinciden 
+**Asegúrese de que ingreso los mismos datos  de username y password que uso a la hora crear el usuario en el Server FTP  ** ya que uno de los dos campos no coinciden 
 
-7. Lo que esta indicando la flecha de color rojo al lado izquierdo corresponde a la carpeta que carga por defecto de nuestro computador en este caso documentos por otro lado lo que esta indicando la flecha de color morado a la derecha hace referencia a la carpeta cuyo nombre es el del usuario con le que se hizo log in de momento vacía porque no contiene ningún archivo
+7. Podemos observar que en nuestro escritorio se creó una carpeta llamada Dropbox y el nombre del user que ingresamos, en este caso seria Dropbox test ya que ha sido el usuario con el que he ingresado 
 
-![alt text](https://i.ibb.co/2nPGYzx/14.png)
+![alt text](https://i.ibb.co/Krsb8Z1/11.png)
 
-8. Para subir un archivo es decir pasar un archivo ubicado en documentos a nuestra carpeta de usuario se hace de la siguiente manera:
-     
-8.1 Doble click sobre la carpeta Documents 
-8.2 Para seleccionar el archivo que desea subir solo búsquelo y luego  click  
-8.3 Por ultimo presione el botón Subir 
+8. Para subir un archivo a tu dropbox basta con copiar en la carpeta Dropbox test(tu carpeta) los archivos o arrastrarlos, inmediatamente estos datos apareceran en la Nube de  nuestro server      
 
 ![alt text](https://i.ibb.co/4RLcVRm/15.png)
 
 Luego de mostrarle el mensaje podrá del lado derecho dar doble click a la carpeta y encontrará el archivo que acaba de subir, puede repetir el procedimiento en caso de querer subir mas archivos a la carpeta del usuario
 
 ![alt text](https://i.ibb.co/sb5Tvd4/16.png)
-
-9. En caso de querer enviar cosas que están en la carpeta del usuario a la carpeta Documents de nuestro computador debe hacer lo siguiente:
-9.1 Doble click para extender la carpeta del usuario y ver su contenido
-8.2 Para seleccionar el archivo que desea subir solo búsquelo y luego  click  
-8.3 Por ultimo presione el botón Descargar 
-
-![alt text](https://i.ibb.co/PQh0SLm/17.png)
-
-En este caso se selecciono el archivo con el nombre iisstart.html que se subió previamente y se envió a la carpeta Documents
-
-En la interfaz se observara el siguiente mensaje presione OK
-
-![alt text](https://i.ibb.co/smFN9fx/18.png)
-
-10.Al extender la carpeta Document podrá observar donde aparece el archivo iisstart.html que acaba de enviar 
-
-![alt text](https://i.ibb.co/dk8b1ry/19.png)
-
-11. En caso de querer ingresar con otro usuario puede presionar el boton Log out y repetir todo el proceso desde el punto 5 de la seccion Ejecutar el cliente
-
-![alt text](https://i.ibb.co/DLcLS0B/20.png)
 
 12.Para cerrar la aplicación solo debe dar click en la x ubicada en la parte superior derecha de la ventana
 
