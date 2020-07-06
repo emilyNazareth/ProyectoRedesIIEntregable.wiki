@@ -69,11 +69,6 @@ Una vez descargado el proyecto en su computador debe realizar una serie de pasos
 
 8. Para subir un archivo a tu dropbox basta con copiar en la carpeta Dropbox test(tu carpeta) los archivos o arrastrarlos, inmediatamente estos datos apareceran en la Nube de  nuestro server      
 
-![alt text](https://i.ibb.co/4RLcVRm/15.png)
-
-Luego de mostrarle el mensaje podrá del lado derecho dar doble click a la carpeta y encontrará el archivo que acaba de subir, puede repetir el procedimiento en caso de querer subir mas archivos a la carpeta del usuario
-
-![alt text](https://i.ibb.co/sb5Tvd4/16.png)
 
 12.Para cerrar la aplicación solo debe dar click en la x ubicada en la parte superior derecha de la ventana
 
