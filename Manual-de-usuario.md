@@ -49,7 +49,7 @@ Una vez descargado el proyecto en su computador debe realizar una serie de pasos
 
 4. Se desplegara una ventana como la que se muestra a continuación 
 
-![alt text]()
+![alt text](https://i.ibb.co/KLmYrQ6/7.png)
 
 
 5.El campo **user **corresponde al nombre con el que creo previamente en el ServerFTP, en este caso seria test o el que usted ingreso cuando lo creo y en el campo **pass**  la contraseña que le asigno al usuario cuando lo creo anteriormente y luego presione el botón Log in, con esto hemos logrado conectarnos a nuestro ServerFTP 
