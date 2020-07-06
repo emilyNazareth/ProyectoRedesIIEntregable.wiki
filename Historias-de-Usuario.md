@@ -1,6 +1,6 @@
 ### Servidor:
 
-Cómo administrador Quiero iniciar el Servidor y registrar nuevos usuarios
+Cómo administrador Quiero iniciar el Servidor y registrar nuevos usuarios para crearles su carpeta correspondiente en el servidor.
 
 
 ### Cliente:
