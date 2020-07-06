@@ -70,9 +70,9 @@ Una vez descargado el proyecto en su computador debe realizar una serie de pasos
 8. Para subir un archivo a tu dropbox basta con copiar en la carpeta Dropbox test(tu carpeta) los archivos o arrastrarlos, inmediatamente estos datos apareceran en la Nube de  nuestro server      
 
 
-12.Para cerrar la aplicación solo debe dar click en la x ubicada en la parte superior derecha de la ventana
+12.Para cerrar la aplicación cliente solo debe dar click en la x ubicada en la parte superior derecha de la ventana
 
-![alt text](https://i.ibb.co/Ms2z7nf/21.png)
+![alt text](https://i.ibb.co/tpJXXHV/12.png)
 
 13.Para detener el servidor se hace de la misma manera solo debe dar click en la x ubicada en la parte superior derecha de la ventana y ya el servidor dejara de correr 
 
