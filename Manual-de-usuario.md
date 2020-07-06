@@ -25,13 +25,13 @@ Una vez descargado el proyecto en su computador debe realizar una serie de pasos
 
 ![alt text](https://i.ibb.co/nRt4d3r/6.png)
 
-7.Para verificar que su usuario se creo correctamente puede ir a el escritorio de su computadora ahí encontrara una carpeta con el nombre ftp 
+7.Para verificar que su usuario se creo correctamente puede ir a el escritorio de su computadora ahí encontrara una carpeta con el nombre NubeFTP
 
-![alt text](https://i.ibb.co/kDPHcLz/7.png)
+![alt text](https://i.ibb.co/2WDNpMz/3.png)
 
 8.Adentro una carpeta con el nombre que usted dígito a la hora de crear el usuario 
  
-![alt text](https://i.ibb.co/KjhzyG1/8.png)1. 
+![alt text](https://i.ibb.co/zb1mdfF/4.png)
 
 ## Ejecutar el cliente
  1. Abra Netbeans y seleccione la opción File->Open Project
@@ -39,20 +39,20 @@ Una vez descargado el proyecto en su computador debe realizar una serie de pasos
 ![alt text](https://i.ibb.co/XSGyYJ1/1.png)
 
 
-2.Seleccione la carpeta donde guardo el proyecto clonado anteriormente de github y seleccione el que se llama ClienteFtp
+2.Seleccione la carpeta donde guardo el proyecto clonado anteriormente de github y seleccione el que se llama Cliente
 
-![alt text](https://i.ibb.co/vqzd88L/9.png)
+![alt text](https://i.ibb.co/k0Q20rh/5.png)
 
-3.Al extender el árbol dando doble click sobre FTPServer seleccione Source Packages->cliene->Cliente.java y click izquierdo Run File tomara unos segundos.
+3.Al extender el árbol dando doble click sobre Cliente seleccione Source Packages->cliente->Cliente.java y click izquierdo Run File tomara unos segundos.
 
-![alt text](https://i.ibb.co/py8fTFv/10.png)
+![alt text](https://i.ibb.co/VDswFsp/6.png)
 
 4. Se desplegara una ventana como la que se muestra a continuación 
 
-![alt text](https://i.ibb.co/LgJ1Tjs/11.png)
+![alt text]()
 
 
-5.El campo **user **corresponde al nombre con el que creo previamente en el FTPServer, en este caso seria test o el que usted ingreso cuando lo creo y en el campo **pass**  la contraseña que le asigno al usuario cuando lo creo anteriormente y luego presione el botón Log in, con esto hemos logrado conectarnos a nuestro FTPServer y nos mostrara un mensaje en caso de que la conexión fue exitosa 
+5.El campo **user **corresponde al nombre con el que creo previamente en el ServerFTP, en este caso seria test o el que usted ingreso cuando lo creo y en el campo **pass**  la contraseña que le asigno al usuario cuando lo creo anteriormente y luego presione el botón Log in, con esto hemos logrado conectarnos a nuestro ServerFTP 
 
 ![alt text](https://i.ibb.co/MsX32k8/12.png)
 
@@ -63,7 +63,7 @@ Una vez descargado el proyecto en su computador debe realizar una serie de pasos
 
 **Asegúrese de que ingreso los mismos datos  de username y password que uso a la hora crear el usuario en el FTPServer ** ya que uno de los dos campos no coinciden 
 
-7. Lo que esta indicando la flecha de color rojo al lado izquierdo corresponde a la carpeta que carga por defecto de nuestro computador en este caso documentos por otro lado lo que esta indicando la flecha de color morado a la derecha hace referencia a la carpeta cuyo nomnbre es el del usuario con le que se hizo log in de momento vacía porque no contiene ningún archivo
+7. Lo que esta indicando la flecha de color rojo al lado izquierdo corresponde a la carpeta que carga por defecto de nuestro computador en este caso documentos por otro lado lo que esta indicando la flecha de color morado a la derecha hace referencia a la carpeta cuyo nombre es el del usuario con le que se hizo log in de momento vacía porque no contiene ningún archivo
 
 ![alt text](https://i.ibb.co/2nPGYzx/14.png)
 
