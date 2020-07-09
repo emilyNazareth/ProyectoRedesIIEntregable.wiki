@@ -22,8 +22,8 @@ Una vez descargado el proyecto en su computador debe realizar una serie de pasos
 ![alt text](https://i.ibb.co/HXCN1yF/4.png)
 
 6. El siguiente paso es crear los usuarios para eso utilizaremos la sección Create User, en **Username **indique el nombre que usted desee ponerlo al usuario y en el campo **Password **digite la contraseña que desee luego presione el botón Create, al hacerlo los campos volverán a estar en blanco lo cual indica que su usuario ya fue creado
--------foto de usuarios y contraseña 
-![alt text](https://i.ibb.co/nRt4d3r/6.png)
+
+![alt text](https://i.ibb.co/0MMnGY2/5.png)
 
 7.Para verificar que su usuario se creo correctamente puede ir a el escritorio de su computadora ahí encontrara una carpeta con el nombre NubeFTP
 
@@ -52,7 +52,7 @@ Una vez descargado el proyecto en su computador debe realizar una serie de pasos
 ![alt text](https://i.ibb.co/KLmYrQ6/7.png)
 
 
-5.El campo **user **corresponde al nombre con el que creo previamente en el ServerFTP, en este caso seria test o el que usted ingreso cuando lo creo y en el campo **pass**  la contraseña que le asigno al usuario cuando lo creo anteriormente y luego presione el botón Log in, con esto hemos logrado conectarnos a nuestro ServerFTP 
+5.El campo **user **corresponde al nombre con el que creo previamente en el Server, en este caso seria test o el que usted ingreso cuando lo creo y en el campo **pass**  la contraseña que le asigno al usuario cuando lo creo anteriormente y luego presione el botón Log in, con esto hemos logrado conectarnos a nuestro Server
 
 ![alt text](https://i.ibb.co/pyL4bVh/9.png)
 
@@ -61,7 +61,7 @@ Una vez descargado el proyecto en su computador debe realizar una serie de pasos
 
 ![alt text](https://i.ibb.co/HYFyttC/10.png)
 
-**Asegúrese de que ingreso los mismos datos  de username y password que uso a la hora crear el usuario en el Server FTP  ** ya que uno de los dos campos no coinciden 
+**Asegúrese de que ingreso los mismos datos  de username y password que uso a la hora crear el usuario en el Server   ** ya que uno de los dos campos no coinciden 
 
 7. Podemos observar que en nuestro escritorio se creó una carpeta llamada Dropbox y el nombre del user que ingresamos, en este caso seria Dropbox test ya que ha sido el usuario con el que he ingresado 
 
